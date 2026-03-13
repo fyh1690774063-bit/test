@@ -1,3 +1,7 @@
 import sys
 
-print("1")
+print("12313")
+
+
+def a():
+    print(1)
